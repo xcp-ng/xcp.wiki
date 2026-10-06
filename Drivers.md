@@ -1,44 +1,8 @@
 A page about drivers and kernel modules that are not kernel built-ins.
 
-See generated list for up to date list: https://github.com/xcp-ng/hypervisor-dev/tree/main/drivers 
+## XCP-ng 8.3
 
-## XCP-ng 8.3 (present by default on all installations)
-| Package                     | XCP-ng 8.3                     | XCP-ng 8.3 alternate driver       | XS 8 base                      | XS 8 earlyaccess         |
-| -                           | -                              | -                                 | -                              | -                        |
-| avago-megaraid-sas          | 07.713.01.00+rc1               |                                   | 07.713.01.00+rc1               | -                        |
-| avago-mpt3sas               | 38.00.00.00-1                  |                                   | 38.00.00.00-1                  | -                        |
-| broadcom-bnxt-en            | 1.10.3_237.1.20.0-8.1          | 1.10.3_232.0.155.5                | 1.10.1_216.1.123.0-1           | 1.10.3_232.0.155.5       |
-| chelsio-cxgb4               | 1.0.1-4                        |                                   | 1.0.1-4                        |                          |
-| cisco-enic                  | 4.5.0.7                        | 4.4.0.1-1                         | 4.2.0.26-1                     | 4.5.0.7-1                |
-| cisco-fnic                  | 2.0.0.90                       | 2.0.0.89-1                        | 2.0.0.85-1                     | 2.0.0.90-1               |
-| emulex-lpfc                 | 12.0.0.10-3                    |   14.4.393.31-1                   | 12.0.0.10-3                    |                          |
-| intel-e1000e                | 5.10.179-2                     | 3.8.7-1                           | 3.8.7-2                        |                          |
-| intel-fm10k                 | 0.26.1-3                       |                                   | 0.26.1-3                       |                          |
-| intel-i40e                  | 2.25.11-4                      | 2.26.8-1                          | 2.9.21-3                       | 2.25.11-2                |
-| intel-ice                   | 1.15.5-2                       | 1.17.2-1                          | 1.6.4-4                        | 1.17.1-2                 |
-| intel-igb                   | 5.13.20-2                      | 5.4.6-2                           | 5.3.5.20-3                     | 5.13.20-2                |
-| intel-igc                   | 5.10.226-2                     | -                                 | -                              | 5.10.214-3               |
-| intel-ixgbe                 | 6.2.5-1                        | 5.9.4-2                           | 5.18.6-1                       |                          |
-| microsemi-aacraid           | 1.2.1.60001-1                  |                                   | 1.2.1.60001-1                  |                          |
-| mellanox-mlnxen `mlx5_core` | 5.9_0.5.5.0-3                  | 5.4_1.0.3.0-2                     | 5.4_1.0.3.0-3                  | 5.9_0.5.5.0-3            |
-| microsemi-smartpqi          | 2.1.30_031                     | 2.1.28_025                        | 2.1.20_035-1                   | 2.1.30_031               |
-| qlogic-fastlinq             | 8.74.0.2-1                     | 8.74.6.0-1                       | 8.55.13.0-1                    | 8.74.0.2-1               |
-| qlogic-netxtreme2           | 7.14.76-2.1                    | 7.15.24-1                         | 7.14.76-2                      |                          |
-| qlogic-qla2xxx              | 10.02.13.00-k-1                | 10.02.14.01-k                     | 10.02.08.01_k-1                | 10.02.13.00_k-1          |
-| (built-in) `mlx4_{en,core}` | 4.0 from kernel 4.19.19        |                                   | 4.0 from kernel 4.19.19        | 4.0 from kernel 4.19.19  |
-| (built-in) `r8169.ko`       | from kernel 4.19.19            | r8169-module-alt 4.19.128-3       | from kernel 4.19.19            | from kernel 4.19.19      |
-| (built-in) `tg3.ko`         | 3.137                          | tg3-module-alt 3.139j             | 3.137                          | 3.137                    |
-| (built-in) `sfc.ko`         | from kernel 4.19.19            | 5.3.18.1012                       | from kernel 4.19.19            | from kernel 4.19.19      |
-
-### Other kernel modules available in XCP-ng 8.3 (not installed by default)
-| Package             | Version   |
-| -                   | -         |
-| aqc111u-module      | 1.3.3.0   |
-| coretemp-module-alt | 1.0-4     |
-| dell-rbu-module     | 4.19.0+1  |
-| ~igc-module~ (deprecated in favour of intel-igc)         | 5.10.200  |
-| mpi3mr-module       | 8.6.1.0.0 |
-| r8125-module        | 9.012.04  |
+The up to date list is available at https://github.com/xcp-ng/hypervisor-dev/blob/main/drivers/README.md
 
 ## XCP-ng 8.2
 | Package                     | XCP-ng 8.2                     | XCP-ng 8.2 alternate driver       | XS 8.2                         | XS 8.2 CU1               | XS driver disk                   |
